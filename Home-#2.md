@@ -1,4 +1,4 @@
-Consecuencias de la Segunda Guerra Mundial
+**Consecuencias de la Segunda Guerra Mundial**
 
 Sociales o demográficas
 
